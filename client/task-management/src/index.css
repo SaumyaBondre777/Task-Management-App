@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-background: #222831;
+  --color-background-dark: #15191f;
+  --color-surface: #393E46;
+  --color-surface-highlight: #464c58;
+  --color-primary: #DFD0B8;
+  --color-primary-hover: #c4b59d;
+  --color-secondary: #948979;
+  --color-text-main: #DFD0B8;
+  --color-text-muted: #948979;
+  --color-border: #393E46;
+  
+  --font-display: "Manrope", "sans-serif";
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  font-family: var(--font-display);
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for a sleek look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-highlight);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+select{
+  color: black;
+}
+
+textarea{
+  color: black;
+} 
+/* editing the input with type date */
+input[type="date"] {
+  color: black;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0.8);
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: black !important;
+  opacity: 1;
+}
+
+input{
+  color: black;
+}
